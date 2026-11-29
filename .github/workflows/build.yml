@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - "TasbihDigital_GitHub.zip"
+      - "TasbihDigital_GitHub_JVM17.zip"
       - ".github/workflows/build.yml"
 
 jobs:
@@ -36,7 +36,7 @@ jobs:
       - name: Extract Android project ZIP
         run: |
           mkdir -p project
-          unzip -o TasbihDigital_GitHub.zip -d project
+          unzip -o TasbihDigital_GitHub_JVM17.zip -d project
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
