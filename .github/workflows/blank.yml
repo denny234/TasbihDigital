@@ -7,7 +7,7 @@ on:
       - main
     paths:
       - "TasbihDigital_GitHub.zip"
-      - ".github/workflows/build.yml"
+      - ".github/workflows/blank.yml"
 
 jobs:
   build:
